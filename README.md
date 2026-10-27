@@ -1,4 +1,4 @@
-# llm-utils
+# LLM utils
 
 Reusable prompts and agent instruction files for use across projects and workflows.
 
